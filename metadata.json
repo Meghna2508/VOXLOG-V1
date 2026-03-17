@@ -1,0 +1,7 @@
+{
+  "name": "VoxLog",
+  "description": "AI-based Voice-to-Text Shift Log with Storage & Communication for industrial environments.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
